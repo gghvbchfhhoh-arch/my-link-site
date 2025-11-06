@@ -1,0 +1,2 @@
+# my-link-site
+FANZAアフィリエイトのリンクページ
